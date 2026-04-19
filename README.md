@@ -12,6 +12,9 @@ A highly interactive, object-oriented Memory Game built from scratch using **Typ
 
 ## 📸 Screenshots
 
+<img width="1354" height="858" alt="Screenshot 2026-04-19 203013" src="https://github.com/user-attachments/assets/2f83d6bf-3730-4df1-a5a8-7dc0c60d185a" />
+
+
 <img width="1138" height="857" alt="screen" src="https://github.com/user-attachments/assets/8dc0bfa0-e1c0-4992-beb1-c88c87273924" />
 
 
