@@ -5,3 +5,4 @@ export interface ICard {
     isMatched: boolean;
     flip(): void;
 }
+//# sourceMappingURL=ICard.d.ts.map

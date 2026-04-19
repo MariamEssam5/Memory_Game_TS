@@ -11,7 +11,7 @@ export class Card {
         this.setElement();
     }
     setElement() {
-        this.element.src = "./assets/back.jpg";
+        this.element.src = "./assets/back.png";
         this.element.setAttribute("data-id", this.id.toString());
     }
     flip() {
@@ -20,7 +20,7 @@ export class Card {
             this.element.src = this.imageSrc;
         }
         else {
-            this.element.src = "./assets/back.jpg";
+            this.element.src = "./assets/back.png";
         }
     }
 }

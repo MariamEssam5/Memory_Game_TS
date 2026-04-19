@@ -14,7 +14,7 @@ export class Card implements ICard {
   }
 
   setElement() {
-    this.element.src = "./assets/back.jpg";
+    this.element.src = "./assets/back.png";
     this.element.setAttribute("data-id", this.id.toString());
   }
 
@@ -23,7 +23,7 @@ export class Card implements ICard {
     if (this.isFlipped) {
       this.element.src = this.imageSrc;
     } else {
-      this.element.src = "./assets/back.jpg";
+      this.element.src = "./assets/back.png";
     }
   }
 }

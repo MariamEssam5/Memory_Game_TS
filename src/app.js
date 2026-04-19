@@ -16,16 +16,16 @@ class MemoryGame {
     winSound = new Audio("./assets/audio/game-over.mp3");
     //el images names 7tteho fe array of strings :
     imagesNames = [
-        "1.jpg",
-        "2.jpg",
-        "3.jpg",
-        "4.jpg",
-        "5.jpg",
-        "6.jpg",
-        "7.jpg",
-        "8.jpg",
-        "9.jpg",
-        "10.jpg",
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png",
+        "8.png",
+        "9.png",
+        "10.png",
     ];
     constructor() {
         this.fullTrack.loop = true; //34an a5ly el sound ele bta3 y4t8l tol el wa2t
